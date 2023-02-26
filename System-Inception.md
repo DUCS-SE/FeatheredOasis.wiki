@@ -43,6 +43,20 @@ _insert diagram here_
 
 **Technical Risk Severity**
 
-* WIP format : TECH-R-x: def (x=index) 
+
+1. Obtaining a database to train the feeder to accurately identify birds
+ * Bus-Mkt: H
+ * Bus-Val: H
+ * Bus-Usrs: H
+
+2. Accurately determining the proper size and type of feed needed per bird species
+ * Bus-Mkt: M
+ * Bus-Val: L
+ * Bus-Usrs: M
+
+3. Understanding how to store local data, organize it, and send it to a larger regional database for analysis
+ * Bus-Mkt: L
+ * Bus-Val: H
+ * Bus-Usrs: H
 
 ***
