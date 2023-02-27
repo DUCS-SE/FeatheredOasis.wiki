@@ -57,22 +57,43 @@ _insert diagram here_
 **Technical Risk Severity**
 
 
-1. Obtaining a database to train the feeder to accurately identify birds
+Tech-R1: Obtaining a database to train the feeder to accurately identify birds
  * Bus-Mkt: H
  * Bus-Val: H
  * Bus-Usrs: H
 
-2. Accurately determining the proper size and type of feed needed per bird species
+Tech-R2: Accurately determining the proper size and type of feed needed per bird species
  * Bus-Mkt: M
  * Bus-Val: L
  * Bus-Usrs: M
 
-3. Understanding how to store local data, organize it, and send it to a larger regional database for analysis
+Tech-R3: Understanding how to store local data, organize it, and send it to a larger regional database for analysis
  * Bus-Mkt: L
  * Bus-Val: H
  * Bus-Usrs: H
 
 ## Business Goals
-*
-*
-*
+* Bus-Mkt : create a market for smart bird feeders
+* Bus-Val: providing data on the local bird population
+* Bus-User: provide an avenue to feed, identify and track birds.
+
+## Risk Mitigation Plan
+### Tech-R1
+* Risk: Obtaining a database to train the feeder to accurately identify birds
+* Mitigation: use small sample sizes to determine what works before training 
+### Tech-R2
+* Risk: Accurately determining the proper size and type of feed needed per bird species
+* Mitigation: use pictures of the same bird species of different sizes when testing 
+### Tech-R3
+* Risk: Understanding how to store local data, organize it, and send it to a larger regional database for analysis
+* Mitigation: look into tutorials for SQL
+
+## Effort Estimate
+### Nominal Effort Calculations
+
+
+### Effort Estimate
+
+
+## Initial Architecture
+insert img
