@@ -91,12 +91,18 @@ Tech-R3: Understanding how to store local data, organize it, and send it to a la
 
 ## Effort Estimate
 ### Nominal Effort Calculations
-Screen: Complexity: Obj:
-Screen: Complexity: Obj:
-Screen: Complexity: Obj:
-Screen: Complexity: Obj:
-Screen: Complexity: Obj:
-Screen: Complexity: Obj:
+
+Screen: Track Local birds | Complexity: Medium | Obj:5
+***
+Screen: Feed Local birds | Complexity: Simple | Obj:1
+***
+Screen: Identify Local birds | Complexity: Simple | Obj:2
+***
+Screen: Watch Birds Be Feed| Complexity: Simple | Obj:1
+***
+Screen: Pull data From local database | Complexity: Difficult | Obj:8
+***
+Screen: Review data Sent by databases | Complexity: Medium | Obj:5
 
 ### Effort Estimate
 
