@@ -96,4 +96,4 @@ Tech-R3: Understanding how to store local data, organize it, and send it to a la
 
 
 ## Initial Architecture
-insert img
+<img width="596" alt="image" src="https://user-images.githubusercontent.com/78034230/221981764-666f735e-4c05-4bf7-9aaa-73dcf0c519c2.png">
