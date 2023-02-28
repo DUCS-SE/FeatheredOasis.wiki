@@ -90,7 +90,11 @@ Tech-R3: Understanding how to store local data, organize it, and send it to a la
 
 ## Effort Estimate
 ### Nominal Effort Calculations
-
+Screen: Complexity: Obj:
+Screen: Complexity: Obj:
+Screen: Complexity: Obj:
+Screen: Complexity: Obj:
+Screen: Complexity: Obj:
 
 ### Effort Estimate
 
