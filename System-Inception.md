@@ -24,7 +24,8 @@
 ### Use case Diagram
 The following diagram shows how different users will use the application that links to the smart bird feeder
 
-_insert diagram here_
+<img width="367" alt="image" src="https://user-images.githubusercontent.com/78034230/221983824-52a62dd7-50ca-498f-ab20-da44b173ed5b.png">
+
 
 ## Technology Plan
 
