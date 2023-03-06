@@ -6,4 +6,5 @@ Our product is a multi chamber bird feeder with a system to identify different b
 
 ## Table of contents 
 * [Business Goals](https://github.com/DUCS-SE/FeatheredOasis/wiki/Business-Goals#business-goals)
+* [System Inception](https://github.com/DUCS-SE/FeatheredOasis/wiki/System-Inception#system-inception)
 * [User Stories](https://github.com/DUCS-SE/FeatheredOasis/wiki/User-stories#user-stories)
