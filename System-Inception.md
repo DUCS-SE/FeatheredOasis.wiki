@@ -53,6 +53,11 @@ The following diagram shows how different users will use the application that li
 * Moderate: Have used the technology in more that one class or have used in some job.
 * Extensive: Have used the technology extensively on a job.
 
+## Business Goals
+* Bus-Mkt : create a market for smart bird feeders
+* Bus-Val: providing data on the local bird population
+* Bus-User: provide an avenue to feed, identify and track birds.
+
 ## Risk Analysis
 
 **Technical Risk Severity**
@@ -73,11 +78,6 @@ Tech-R3: Understanding how to store local data, organize it, and send it to a la
  * Bus-Val: H
  * Bus-Usrs: H
 
-## Business Goals
-* Bus-Mkt : create a market for smart bird feeders
-* Bus-Val: providing data on the local bird population
-* Bus-User: provide an avenue to feed, identify and track birds.
-
 ## Risk Mitigation Plan
 ### Tech-R1
 * Risk: Obtaining a database to train the feeder to accurately identify birds
@@ -90,6 +90,7 @@ Tech-R3: Understanding how to store local data, organize it, and send it to a la
 * Mitigation: look into tutorials for SQL
 
 ## Effort Estimate
+
 ### Nominal Effort Calculations
 
 Screen: Track Local birds | Complexity: Medium | Obj:5
