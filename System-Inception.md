@@ -104,9 +104,17 @@ Screen: Watch Birds Be Feed| Complexity: Simple | Obj:1
 Screen: Pull data From local database | Complexity: Difficult | Obj:8
 ***
 Screen: Review data Sent by databases | Complexity: Medium | Obj:5
+## Components
+AI       10 * 3 | Obj: 30
+Database 5  * 3 | Obj: 15
+Server   7  * 2 | Obj: 14
+***
+Total : 81
 
 ### Effort Estimate
-
+PROD = Low 
+we are not familiar with most of the technology we need to complete this project but we are familiar in the languages needed to accomplish the task/  
+effort = (81*(1-0/100))/7 = 11.57 Person Months 
 
 ## Initial Architecture
 <img width="596" alt="image" src="https://user-images.githubusercontent.com/78034230/221981764-666f735e-4c05-4bf7-9aaa-73dcf0c519c2.png">
