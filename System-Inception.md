@@ -59,6 +59,22 @@ The following diagram shows how different users will use the application that li
 * Bus-Usrs: provide an avenue to feed, identify and track birds.
 
 ## Risk Analysis
+(added all)
+## Business Risks
+Bus-R-1: Breech in data security leaking gps, and picture data
+ * Likelihood: M
+ * Impact: H
+ * Severity: M
+
+Bus-R-2: increasing the population size of multiple bird species to a unsustainable amount 
+ * Likelihood: L
+ * Impact: M
+ * Severity: L
+
+Bus-R-3: Unforeseen loss in power in the system 
+ * Likelihood: M
+ * Impact: H
+ * Severity: M
 
 **Technical Risk Severity**
 
@@ -73,21 +89,21 @@ Tech-R2: Accurately determining the proper size and type of feed needed per bird
  * Bus-Val: L
  * Bus-Usrs: M
 
-Tech-R3: Understanding how to store local data, organize it, and send it to a larger regional database for analysis
+Tech-R3: Understanding how to store local data, organize it, in a way we are able to make a accurate reading based on the size of the region (new)
  * Bus-Mkt: L
- * Bus-Val: H
- * Bus-Usrs: H
+ * Bus-Val: M
+ * Bus-Usrs: M
 
 ## Risk Mitigation Plan
 ### Tech-R1
 * Risk: Obtaining a database to train the feeder to accurately identify birds
-* Mitigation: use small sample sizes to determine what works before training 
+* Mitigation: use small sample sizes to determine what works before training (new)
 ### Tech-R2
 * Risk: Accurately determining the proper size and type of feed needed per bird species
-* Mitigation: use pictures of the same bird species of different sizes when testing 
+* Mitigation: use pictures of the same bird species of different sizes, distanceses, and lighting when testing (new)
 ### Tech-R3
-* Risk: Understanding how to store local data, organize it, and send it to a larger regional database for analysis
-* Mitigation: look into tutorials for SQL
+* Risk: Understanding how to store local data, organize it, and send it to a larger regional database for analysis 
+* Mitigation: Hire an SQL consultant, and/or Open source AI and database(new)
 
 ## Effort Estimate
 
