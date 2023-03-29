@@ -4,3 +4,5 @@ Tech-R2: Accurately determining the proper size and type of feed needed per bird
 
 MVP
 a database of different birds and what they eat that allows a user to input a name of the bird and the weight to recive the type of food as well as the amount that should be dispensed
+
+Total Units : 34
