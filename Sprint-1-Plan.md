@@ -1,7 +1,7 @@
-As a Landlord I would like to identify what birds are living on my land
+Identify what birds 
 story points : 21
 
-As a Bird enthusiast I would like to feed birds 
+Feed birds the appropriate amount 
 story points : 13
 
 MVP
