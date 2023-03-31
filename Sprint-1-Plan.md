@@ -1,16 +1,16 @@
-#Spint 1 plan
-##Identify what birds 
+# Spint 1 plan
+## Identify what birds 
 story points : 21
 
-##Feed birds the appropriate amount 
+## Feed birds the appropriate amount 
 story points : 13
 
-##MVP
+## MVP
 a database of different birds and what they eat that allows a user to input a name of the bird and the weight to receive the type of food as well as the amount that should be dispensed
 
-##Total story points  : 34
+## Total story points  : 34
 
-#todo:
+# todo:
 
 * Make a database with local bird populations
 
@@ -20,24 +20,24 @@ a database of different birds and what they eat that allows a user to input a na
 
 * make a second value that determines amount that would be a multiplier based on size and bird species 
 
-#Security Attacks
+# Security Attacks
 
-##Broken Access control 
-*desc : Access control enforces policy such that users cannot act outside of their intended permissions. Failures typically lead to unauthorized information disclosure, modification, or destruction of all data or performing a business function outside the user's limits.  
-*Ref : https://owasp.org/Top10/A01_2021-Broken_Access_Control/
+## Broken Access control 
+* desc : Access control enforces policy such that users cannot act outside of their intended permissions. Failures typically lead to unauthorized information disclosure, modification, or destruction of all data or performing a business function outside the user's limits.  
+* Ref : https://owasp.org/Top10/A01_2021-Broken_Access_Control/
 
-##Cryptographic Failures
-*desc : The first thing is to determine the protection needs of data in transit and at rest. For example, passwords, credit card numbers, health records, personal information, and business secrets require extra protection, mainly if that data falls under privacy laws, e.g., EU's General Data Protection Regulation (GDPR), or regulations, e.g., financial data protection such as PCI Data Security Standard (PCI DSS).
-*Ref : https://owasp.org/Top10/A02_2021-Cryptographic_Failures/
+## Cryptographic Failures
+* desc : The first thing is to determine the protection needs of data in transit and at rest. For example, passwords, credit card numbers, health records, personal information, and business secrets require extra protection, mainly if that data falls under privacy laws, e.g., EU's General Data Protection Regulation (GDPR), or regulations, e.g., financial data protection such as PCI Data Security Standard (PCI DSS).
+* Ref : https://owasp.org/Top10/A02_2021-Cryptographic_Failures/
 
-##Injection
-*desc : Hostile data is directly used or concatenated. The SQL or command contains the structure and malicious data in dynamic queries, commands, or stored procedures.
-*Ref : https://owasp.org/Top10/A03_2021-Injection/
+## Injection
+* desc : Hostile data is directly used or concatenated. The SQL or command contains the structure and malicious data in dynamic queries, commands, or stored procedures.
+* Ref : https://owasp.org/Top10/A03_2021-Injection/
 
-##Insecure Design
-*desc : Insecure design is a broad category representing different weaknesses, expressed as “missing or ineffective control design.”
-*Ref : https://owasp.org/Top10/A04_2021-Insecure_Design/
+## Insecure Design
+* desc : Insecure design is a broad category representing different weaknesses, expressed as “missing or ineffective control design.”
+* Ref : https://owasp.org/Top10/A04_2021-Insecure_Design/
 
-##Server-Side Request Forgery
-*desc : SSRF flaws occur whenever a web application is fetching a remote resource without validating the user-supplied URL. It allows an attacker to coerce the application to send a crafted request to an unexpected destination, even when protected by a firewall, VPN, or another type of network access control list (ACL).
-*Ref : https://owasp.org/Top10/A10_2021-Server-Side_Request_Forgery_%28SSRF%29/
+## Server-Side Request Forgery
+* desc : SSRF flaws occur whenever a web application is fetching a remote resource without validating the user-supplied URL. It allows an attacker to coerce the application to send a crafted request to an unexpected destination, even when protected by a firewall, VPN, or another type of network access control list (ACL).
+* Ref : https://owasp.org/Top10/A10_2021-Server-Side_Request_Forgery_%28SSRF%29/
