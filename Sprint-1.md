@@ -10,6 +10,7 @@ a database of different birds and what they eat that allows a user to input a na
 
 ## Total story points  : 34
 
+
 # todo:
 
 * Make a database with local bird populations
@@ -19,6 +20,8 @@ a database of different birds and what they eat that allows a user to input a na
 * Link the data together using a bird as a input to receive type of food
 
 * make a second value that determines amount that would be a multiplier based on size and bird species 
+
+
 
 # Security Attacks
 
