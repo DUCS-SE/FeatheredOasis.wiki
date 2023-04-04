@@ -26,6 +26,9 @@ a database of different birds and what they eat that allows a user to input a na
 <img width="351" alt="1st use case" src="https://user-images.githubusercontent.com/78049195/229897508-10f35601-e9d2-4dea-97dc-b531042691f9.PNG">
 <img width="351" alt="2nd use case" src="https://user-images.githubusercontent.com/78049195/229897524-3f4ac6c8-89fa-42bc-a353-b372e22bfcf9.PNG">
 
+# Abuse Case
+![image](https://user-images.githubusercontent.com/78049195/229901024-f6f789be-22ce-449a-9d6d-707d83a82c53.png)
+
 # Security Attacks
 
 ## Broken Access control 
