@@ -20,7 +20,9 @@ a database of different birds and what they eat that allows a user to input a na
 * Link the data together using a bird as a input to receive type of food
 
 * make a second value that determines amount that would be a multiplier based on size and bird species 
-
+# Backlog
+As a User I would like to feed birds
+As a User I would like to identify what birds are living on my land
 # Use Case
 
 <img width="351" alt="1st use case" src="https://user-images.githubusercontent.com/78049195/229897508-10f35601-e9d2-4dea-97dc-b531042691f9.PNG">
