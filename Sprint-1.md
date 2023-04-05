@@ -1,4 +1,5 @@
-# Spint 1 plan
+# Spint 1 elaboration
+
 ## Identify what birds 
 story points : 21
 
