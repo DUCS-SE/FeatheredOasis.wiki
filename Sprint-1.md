@@ -53,3 +53,22 @@ a database of different birds and what they eat that allows a user to input a na
 ## Server-Side Request Forgery
 * desc : SSRF flaws occur whenever a web application is fetching a remote resource without validating the user-supplied URL. It allows an attacker to coerce the application to send a crafted request to an unexpected destination, even when protected by a firewall, VPN, or another type of network access control list (ACL).
 * Ref : https://owasp.org/Top10/A10_2021-Server-Side_Request_Forgery_%28SSRF%29/
+
+## Technology Plan
+
+**Mobile App**
+* IOS: Tutorial
+* Android: tutorial
+
+***
+
+**Application and Web Development**
+* Java Script: Moderate
+* React Native: Tutorial 
+
+***
+
+**Server**
+* SQL: Small Scale  
+
+***
