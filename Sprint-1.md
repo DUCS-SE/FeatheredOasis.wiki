@@ -86,3 +86,6 @@ a database of different birds and what they eat that allows a user to input a na
 ### Tech-R3
 * Risk: Understanding how to store local data, organize it, and send it to a larger regional database for analysis 
 * Mitigation: Hire an SQL consultant, and/or Open source AI and database(new)
+# System architecture 
+![image](https://user-images.githubusercontent.com/78049195/230170067-0950b25f-66d8-412d-8941-8185d8acaa09.png)
+
