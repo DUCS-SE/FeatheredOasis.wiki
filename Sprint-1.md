@@ -72,3 +72,16 @@ a database of different birds and what they eat that allows a user to input a na
 * SQL: Small Scale  
 
 ***
+
+**Technical Risk Severity**
+
+
+### Tech-R1
+* Risk: Obtaining a database to train the feeder to accurately identify birds
+* Mitigation: use small sample sizes to determine what works before training (new)
+### Tech-R2
+* Risk: Accurately determining the proper size and type of feed needed per bird species
+* Mitigation: use pictures of the same bird species of different sizes, distanceses, and lighting when testing (new)
+### Tech-R3
+* Risk: Understanding how to store local data, organize it, and send it to a larger regional database for analysis 
+* Mitigation: Hire an SQL consultant, and/or Open source AI and database(new)
