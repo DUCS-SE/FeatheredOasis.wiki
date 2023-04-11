@@ -3,10 +3,32 @@
 * Identify bird : As a User I would like to identify what birds are living on my land
 ## Actor Details 
 * User : a user is a broad term for every person who uses the app, admins are users and customers are users.
-## Use Case
+## Use Case Model
+![Screenshot 2023-04-11 142531](https://user-images.githubusercontent.com/78034230/231268599-9d27552e-b433-4c68-95d3-ab4b970219ca.png)
 
-<img width="351" alt="1st use case" src="https://user-images.githubusercontent.com/78049195/229897508-10f35601-e9d2-4dea-97dc-b531042691f9.PNG">
-<img width="351" alt="2nd use case" src="https://user-images.githubusercontent.com/78049195/229897524-3f4ac6c8-89fa-42bc-a353-b372e22bfcf9.PNG">
+# Requirements Analysis
+
+## Feed a Bird Story
+ * For Sprint 1, we are displaying appropriate information to accurately feed a bird.
+ * [Insert Object Analysis for Feed Bird story here]
+
+## Identify a bird story
+![proto](https://user-images.githubusercontent.com/78034230/231270715-8c0dab58-6e29-4286-a38d-b848d26767d0.PNG)
+
+# Design
+
+## Elaboration Class Diagram
+ * [Insert Here]
+
+## Elaboration Architecture
+ * [Insert Here]
+
+# Sprint 1 Acceptance Plan
+## Functionality Tested
+
+## Testing Methodology
+
+## Coding Tutorial
 
 ## To do
  * Coding tutorial : description and link
