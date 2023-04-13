@@ -4,11 +4,11 @@
 * Feed a bird : As a User I would like to feed birds
 * Identify a bird : As a User I would like to identify what birds are living on my land
 
-   ### Identify what birds 
-   story points : 21
-
    ### Feed birds the appropriate amount 
    story points : 13
+
+   ### Identify what birds 
+   story points : 21
 
    ### MVP
    a database of different birds and what they eat that allows a user to input a name of the bird and the weight to receive the type of food as well as 
