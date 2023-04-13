@@ -1,15 +1,18 @@
-## Backlog
-* Feed bird : As a User I would like to feed birds
-* Identify bird : As a User I would like to identify what birds are living on my land
+# Requirements
 
-## Identify what birds 
-story points : 21
+##  Backlog
+* Feed a bird : As a User I would like to feed birds
+* Identify a bird : As a User I would like to identify what birds are living on my land
 
-## Feed birds the appropriate amount 
-story points : 13
+   ### Identify what birds 
+   story points : 21
 
-### MVP
-a database of different birds and what they eat that allows a user to input a name of the bird and the weight to receive the type of food as well as the amount that should be dispensed
+   ### Feed birds the appropriate amount 
+   story points : 13
+
+   ### MVP
+   a database of different birds and what they eat that allows a user to input a name of the bird and the weight to receive the type of food as well as 
+   the amount that should be dispensed
 
 ### Total story points  : 34
 
@@ -26,7 +29,7 @@ a database of different birds and what they eat that allows a user to input a na
 
 ## Actor details
 * User : a user is a broad term for every person who uses the app, admins are users and customers are users.
-## Use Case
+## Use Case Model
 ![Screenshot 2023-04-11 142531](https://user-images.githubusercontent.com/78034230/231268098-4593af31-080a-4316-8a84-938cd41d8545.png)
 
 ## Abuse Case
@@ -54,7 +57,7 @@ a database of different birds and what they eat that allows a user to input a na
 * desc : SSRF flaws occur whenever a web application is fetching a remote resource without validating the user-supplied URL. It allows an attacker to coerce the application to send a crafted request to an unexpected destination, even when protected by a firewall, VPN, or another type of network access control list (ACL).
 * Ref : https://owasp.org/Top10/A10_2021-Server-Side_Request_Forgery_%28SSRF%29/
 
-### Technology Plan
+# Technology Plan
 
 **Mobile App**
 * IOS: Tutorial
@@ -73,7 +76,7 @@ a database of different birds and what they eat that allows a user to input a na
 
 ***
 
-**Technical Risk Severity**
+# Technical Risk Severity
 
 
 ### Tech-R1
