@@ -26,11 +26,18 @@
 
 # Sprint 1 Acceptance Plan
 ## Functionality Tested
+ _Feed a bird Use Case_
+ Following the completion of Sprint 1, the following functionality of the Feed a bird Use Case will be implemented:
+ * Displaying a bird input screen
+ * A button will be used to submit the bird info request
+ * A basic mySQL database of birds
+ * Upon input, the app will return either an error or the correct bird feed information
+ * The app is functional on both iOS and Android
 
 ## Testing Methodology
+An in-house test will be conducted on a prototype application to verify that all functionality listed above has been implemented correctly.
 
 ## Coding Tutorial
 
 ## To do
  * Coding tutorial : description and link
- * Rework Use and Abuse case diagram. Abuse case requirement/analysis?
