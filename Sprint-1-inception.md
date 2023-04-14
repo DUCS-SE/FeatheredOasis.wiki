@@ -32,7 +32,10 @@
 ## Use Case Model
 ![Screenshot 2023-04-11 142531](https://user-images.githubusercontent.com/78034230/231268098-4593af31-080a-4316-8a84-938cd41d8545.png)
 
-## Abuse Case
+## Abuse Case Story
+ * As a database attacker, I want to inject code into an input to alter data within the database in order to damage the reputation of the company.
+
+## Abuse Case Model
 ![image](https://user-images.githubusercontent.com/78049195/229901024-f6f789be-22ce-449a-9d6d-707d83a82c53.png)
 
 ## Security Attacks
