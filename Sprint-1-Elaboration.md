@@ -27,7 +27,8 @@
 # Sprint 1 Acceptance Plan
 ## Functionality Tested
  _Feed a bird Use Case_
- Following the completion of Sprint 1, the following functionality of the Feed a bird Use Case will be implemented:
+ 
+Following the completion of Sprint 1, the following functionality of the Feed a bird Use Case will be implemented:
  * Displaying a bird input screen
  * A button will be used to submit the bird info request
  * A basic mySQL database of birds
