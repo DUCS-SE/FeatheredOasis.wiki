@@ -15,3 +15,6 @@
 ## Design
 
 ### Class Design (static structure design)
+
+![image](https://user-images.githubusercontent.com/78034230/234387571-68702c50-feb8-4f01-b86f-fa6b40041e08.png)
+
