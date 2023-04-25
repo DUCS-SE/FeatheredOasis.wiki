@@ -39,6 +39,5 @@ Following the completion of Sprint 1, the following functionality of the Feed a 
 An in-house test will be conducted on a prototype application to verify that all functionality listed above has been implemented correctly.
 
 ## Coding Tutorial
-
-## To do
- * Coding tutorial : description and link
+https://youtu.be/7S_tz1z_5bA
+ * An introductory tutorial about the fundamentals of MySQL.
