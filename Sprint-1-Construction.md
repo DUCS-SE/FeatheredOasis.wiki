@@ -24,6 +24,9 @@
 
 ![image](https://user-images.githubusercontent.com/78034230/235772582-a5be0b6d-4e43-4a4a-93ce-ff70af0ac5cc.png)
 
+![image](https://user-images.githubusercontent.com/78034230/235773757-ab62cab7-caa7-40fc-a831-372d8b9ca2ab.png)
+
+
 ### Data Design
  * PK: Primary Key
 ![image](https://user-images.githubusercontent.com/78034230/235772779-ffccab0d-1251-4ed0-9dcb-85c7acecf2a2.png)
