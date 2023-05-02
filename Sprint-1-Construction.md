@@ -28,5 +28,11 @@
 
 
 ### Data Design
- * PK: Primary Key
+
+* PK: Primary Key
+
 ![image](https://user-images.githubusercontent.com/78034230/235772779-ffccab0d-1251-4ed0-9dcb-85c7acecf2a2.png)
+
+### Construction and Deployment Design
+
+![image](https://user-images.githubusercontent.com/78034230/235777229-bf55abb4-6b03-4e99-9bd8-8d8f09477931.png)
