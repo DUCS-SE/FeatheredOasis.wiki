@@ -20,3 +20,10 @@
 
 ![image](https://user-images.githubusercontent.com/78034230/234387571-68702c50-feb8-4f01-b86f-fa6b40041e08.png)
 
+### User Interface Design
+
+![image](https://user-images.githubusercontent.com/78034230/235772582-a5be0b6d-4e43-4a4a-93ce-ff70af0ac5cc.png)
+
+### Data Design
+ * PK: Primary Key
+![image](https://user-images.githubusercontent.com/78034230/235772779-ffccab0d-1251-4ed0-9dcb-85c7acecf2a2.png)
